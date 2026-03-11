@@ -1,0 +1,64 @@
+#
+#  set <adc_number> [channel] [new_value]
+#
+axi=axireg
+BASE_ADDR=0x2000
+new_value=
+  channel=
+      adc= 
+
+fetch()
+{
+    local adc=$1
+    local channel=$2
+    local address=$(($BASE_ADDR + $adc*32 + $channel*4))
+    $axi -dec $address
+}
+
+set_value()
+{
+    local adc=$1
+    local channel=$2
+    local value=$3
+ 
+    local address=$(($BASE_ADDR + $adc*32 + $channel*4))
+    $axi $address $value
+}
+
+
+if [ -z $1 ]; then
+    echo "Missing ADC number"
+    exit 1
+fi
+adc=$1; shift
+
+if [ $adc -lt 0 ] || [ $adc -gt 3 ]; then
+    echo "ADC must be between 0 and 3"
+    exit 1
+fi
+
+channel=$1; shift
+if [ ! -z $channel ]; then
+    if [ $channel -lt 0 ] || [ $channel -gt 7 ]; then
+        echo "Channel must be between 0 and 7"
+        exit 1
+    fi
+    new_value=$1; shift
+fi
+
+
+if [ -z $channel ]; then
+    for channel in {0..7}; do
+        value=$(fetch $adc $channel)
+        printf "%d: 0x%04X\n" $channel $value
+
+    done
+elif [ -z $new value ]; then
+    value=$(fetch $adc $channel)
+    printf "0x%04X\n" $value
+
+else
+    set_value $adc $channel $new_value
+fi
+
+

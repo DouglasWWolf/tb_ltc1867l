@@ -1,0 +1,58 @@
+{
+   "ActiveEmotionalView":"No Loops",
+   "Default View_ScaleFactor":"1.0",
+   "Default View_TopLeft":"-570,-167",
+   "DisplayTieOff":"1",
+   "ExpandedHierarchyInLayout":"",
+   "No Loops_ExpandedHierarchyInLayout":"",
+   "No Loops_Layout":"# # String gsaved with Nlview 7.0r4  2019-12-20 bk=1.5203 VDI=41 GEI=36 GUI=JA:10.0 TLS
+#  -string -flagsOSRD
+preplace port port-id_clk -pg 1 -lvl 0 -x 0 -y 160 -defaultsOSRD
+preplace port port-id_spi_sclk -pg 1 -lvl 0 -x 0 -y 100 -defaultsOSRD
+preplace port port-id_spi_mosi -pg 1 -lvl 0 -x 0 -y 120 -defaultsOSRD
+preplace port port-id_spi_miso -pg 1 -lvl 0 -x 0 -y 140 -defaultsOSRD -left
+preplace portBus slave_select -pg 1 -lvl 0 -x 0 -y 80 -defaultsOSRD
+preplace inst ltc1867l_emu_0 -pg 1 -lvl 1 -x 120 -y 200 -defaultsOSRD -pinDir clk left -pinY clk 0L -pinDir csn_conv right -pinY csn_conv 0R -pinDir spi_sclk right -pinY spi_sclk 20R -pinDir spi_mosi right -pinY spi_mosi 40R -pinDir spi_miso right -pinY spi_miso 60R
+preplace inst ltc1867l_emu_1 -pg 1 -lvl 1 -x 120 -y 360 -defaultsOSRD -pinDir clk left -pinY clk 0L -pinDir csn_conv right -pinY csn_conv 0R -pinDir spi_sclk right -pinY spi_sclk 20R -pinDir spi_mosi right -pinY spi_mosi 40R -pinDir spi_miso right -pinY spi_miso 60R
+preplace inst ltc1867l_emu_2 -pg 1 -lvl 1 -x 120 -y 520 -defaultsOSRD -pinDir clk left -pinY clk 0L -pinDir csn_conv right -pinY csn_conv 0R -pinDir spi_sclk right -pinY spi_sclk 20R -pinDir spi_mosi right -pinY spi_mosi 40R -pinDir spi_miso right -pinY spi_miso 60R
+preplace inst adc_mux -pg 1 -lvl 2 -x 380 -y 60 -swap {0 1 2 3 4 5 6 7 8 9 10 11 12 14 15 16 20 17 18 19 13} -defaultsOSRD -pinDir clk left -pinY clk 0L -pinBusDir slave_select left -pinBusY slave_select 20L -pinDir spi_sclk left -pinY spi_sclk 40L -pinDir spi_mosi left -pinY spi_mosi 60L -pinDir spi_miso left -pinY spi_miso 80L -pinDir adc0_csn_conv left -pinY adc0_csn_conv 140L -pinDir adc0_spi_sclk left -pinY adc0_spi_sclk 160L -pinDir adc0_spi_mosi left -pinY adc0_spi_mosi 180L -pinDir adc0_spi_miso left -pinY adc0_spi_miso 200L -pinDir adc1_csn_conv left -pinY adc1_csn_conv 300L -pinDir adc1_spi_sclk left -pinY adc1_spi_sclk 320L -pinDir adc1_spi_mosi left -pinY adc1_spi_mosi 340L -pinDir adc1_spi_miso left -pinY adc1_spi_miso 360L -pinDir adc2_csn_conv left -pinY adc2_csn_conv 460L -pinDir adc2_spi_sclk left -pinY adc2_spi_sclk 480L -pinDir adc2_spi_mosi left -pinY adc2_spi_mosi 500L -pinDir adc2_spi_miso left -pinY adc2_spi_miso 520L -pinDir adc3_csn_conv right -pinY adc3_csn_conv 0R -pinDir adc3_spi_sclk right -pinY adc3_spi_sclk 20R -pinDir adc3_spi_mosi right -pinY adc3_spi_mosi 40R -pinDir adc3_spi_miso left -pinY adc3_spi_miso 380L
+preplace netloc source_100mhz_sys_clk 1 0 2 20 60 NJ
+preplace netloc ltc1867l_slave_select 1 0 2 NJ 80 NJ
+preplace netloc ltc1867l_spi_sclk 1 0 2 NJ 100 NJ
+preplace netloc ltc1867l_spi_mosi 1 0 2 NJ 120 NJ
+preplace netloc adc_mux_spi_miso 1 0 2 NJ 140 NJ
+preplace netloc adc_mux_adc0_csn_conv 1 1 1 N 200
+preplace netloc adc_mux_adc0_spi_sclk 1 1 1 N 220
+preplace netloc adc_mux_adc0_spi_mosi 1 1 1 N 240
+preplace netloc ltc1867l_emu_0_spi_miso 1 1 1 N 260
+preplace netloc adc_mux_adc1_spi_sclk 1 1 1 N 380
+preplace netloc adc_mux_adc1_csn_conv 1 1 1 N 360
+preplace netloc adc_mux_adc1_spi_mosi 1 1 1 N 400
+preplace netloc ltc1867l_emu_1_spi_miso 1 1 1 N 420
+preplace netloc adc_mux_adc2_csn_conv 1 1 1 N 520
+preplace netloc adc_mux_adc2_spi_sclk 1 1 1 N 540
+preplace netloc adc_mux_adc2_spi_mosi 1 1 1 N 560
+preplace netloc ltc1867l_emu_2_spi_miso 1 1 1 N 580
+levelinfo -pg 1 0 120 380 540
+pagesize -pg 1 -db -bbox -sgen -170 0 540 640
+",
+   "No Loops_ScaleFactor":"1.0",
+   "No Loops_TopLeft":"-543,-30",
+   "guistr":"# # String gsaved with Nlview 7.0r4  2019-12-20 bk=1.5203 VDI=41 GEI=36 GUI=JA:10.0 TLS
+#  -string -flagsOSRD
+preplace port port-id_clk -pg 1 -lvl 0 -x 0 -y 110 -defaultsOSRD
+preplace port port-id_spi_sclk -pg 1 -lvl 0 -x 0 -y 150 -defaultsOSRD
+preplace port port-id_spi_mosi -pg 1 -lvl 0 -x 0 -y 170 -defaultsOSRD
+preplace port port-id_spi_miso -pg 1 -lvl 2 -x 360 -y 50 -defaultsOSRD
+preplace portBus slave_select -pg 1 -lvl 0 -x 0 -y 130 -defaultsOSRD
+preplace inst adc_mux -pg 1 -lvl 1 -x 180 -y 180 -defaultsOSRD
+preplace netloc source_100mhz_sys_clk 1 0 1 NJ 110
+preplace netloc ltc1867l_slave_select 1 0 1 NJ 130
+preplace netloc ltc1867l_spi_sclk 1 0 1 NJ 150
+preplace netloc ltc1867l_spi_mosi 1 0 1 NJ 170
+preplace netloc adc_mux_spi_miso 1 1 1 N 50
+levelinfo -pg 1 0 180 360
+pagesize -pg 1 -db -bbox -sgen -180 0 470 360
+"
+}
+
